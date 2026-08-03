@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vote Submitted</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="login-card success-card">
+
+<div class="success-icon">
+
+✔
+
+</div>
+
+<h1>Vote Submitted Successfully</h1>
+
+<p class="subtitle">
+
+Thank you for participating in the election.
+
+</p>
+
+<div class="rules">
+
+<ul>
+
+<li>✔ Your vote has been securely recorded.</li>
+
+<li>✔ Your identity remains confidential.</li>
+
+<li>✔ You cannot vote again using the same account.</li>
+
+</ul>
+
+</div>
+
+<button onclick="logout()">
+
+Logout
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function logout(){
+
+localStorage.removeItem("voterName");
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

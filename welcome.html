@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Welcome</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="login-card">
+
+<img src="images/logo.png" class="logo">
+
+<h1>Welcome</h1>
+
+<h2 id="username"></h2>
+
+<p class="subtitle">
+
+Your identity has been successfully verified.
+
+</p>
+
+<div class="rules">
+
+<h3>Election Guidelines</h3>
+
+<ul>
+
+<li>✔ Vote only once.</li>
+
+<li>✔ Your vote is confidential.</li>
+
+<li>✔ Your vote cannot be changed once submitted.</li>
+
+<li>✔ Please verify your candidate before voting.</li>
+
+</ul>
+
+</div>
+
+<button onclick="goVote()">
+
+Proceed to Vote →
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let name=localStorage.getItem("voterName");
+
+if(name==null){
+
+window.location.href="index.html";
+
+}
+
+document.getElementById("username").innerHTML="Hello, "+name+" 👋";
+
+function goVote(){
+
+window.location.href="vote.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

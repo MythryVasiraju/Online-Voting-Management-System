@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="dashboard">
+
+<h1>🏛 Online Voting Dashboard</h1>
+
+<p class="subtitle">
+Election Result Analytics
+</p>
+
+<!-- Statistics -->
+
+<div class="stats">
+
+<div class="box">
+<h3>Total Votes</h3>
+<h2 id="totalVotes">0</h2>
+</div>
+
+<div class="box">
+<h3>Leading Party</h3>
+<h2 id="winner">-</h2>
+</div>
+
+<div class="box">
+<h3>Voting Status</h3>
+<h2>Live</h2>
+</div>
+
+</div>
+
+<!-- Table -->
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Party</th>
+<th>Votes</th>
+<th>Percentage</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>BJP</td>
+
+<td id="bjpVotes">0</td>
+
+<td id="bjpPercent">0%</td>
+
+</tr>
+
+<tr>
+
+<td>Congress</td>
+
+<td id="congressVotes">0</td>
+
+<td id="congressPercent">0%</td>
+
+</tr>
+
+<tr>
+
+<td>BRS</td>
+
+<td id="brsVotes">0</td>
+
+<td id="brsPercent">0%</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<br>
+
+<h2>Vote Distribution</h2>
+
+<canvas id="voteChart"></canvas>
+
+<br><br>
+
+<h2>Vote Progress</h2>
+
+<div class="progress-container">
+
+<p>BJP</p>
+
+<div class="progress">
+
+<div id="bjpBar" class="progress-fill"></div>
+
+</div>
+
+</div>
+
+<div class="progress-container">
+
+<p>Congress</p>
+
+<div class="progress">
+
+<div id="congressBar" class="progress-fill"></div>
+
+</div>
+
+</div>
+
+<div class="progress-container">
+
+<p>BRS</p>
+
+<div class="progress">
+
+<div id="brsBar" class="progress-fill"></div>
+
+</div>
+
+</div>
+
+<h2>Vote Comparison</h2>
+
+<canvas id="barChart"></canvas>
+
+<br>
+
+<button onclick="downloadResults()">
+Download Results
+</button>
+
+<br><br>
+
+<button onclick="logout()">
+Logout
+</button>
+
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
