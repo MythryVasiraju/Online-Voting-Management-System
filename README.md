@@ -26,8 +26,8 @@ A modern and responsive Online Voting Management System developed using **HTML**
 
 ## Technologies Used
 
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 
 ---
